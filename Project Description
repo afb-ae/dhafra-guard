@@ -1,4 +1,5 @@
-DhafraGuard AI is an intelligent community safety system designed to enhance safety and proactive hazard management, particularly in remote and rural areas of Al Dhafra
-It integrates edge artificial intelligence, real-time computer vision and GSM communication to identify potential hazards, in hazardous zones.
-Using an NVIDIA Jetson Nano, camera and SIM800 module, the system is designed to process live video locally, detect and track objects, assess risks based on location, movement and duration, and send automated SMS alerts to designated personnel without continuous internet connectivity.
-The project aims to provide an affordable, scalable solution supporting  safer communities.
+DhafraGuard AI is an intelligent, edge AI-based safety and security monitoring system designed to function as a smart digital safety guard for communities, public facilities, roads, restricted areas, industrial sites and outdoor events across Al Dhafra.
+The system utilizes NVIDIA Jetson Nano, dual AI-enabled cameras, an automated pan–tilt camera mechanism and GSM communication technology to detect objects, monitor movement, identify safety violations and respond to potential hazards in real time.
+Unlike conventional CCTV systems that primarily record video footage, DhafraGuard AI is designed to actively analyze its surroundings, identify potentially dangerous situations, generate audible and visual warnings, and notify designated security personnel and emergency response teams when intervention is required.
+The system operates locally using edge artificial intelligence, reducing dependence on internet connectivity and making it particularly suitable for remote areas, desert environments, farms, construction sites and community events such as the Liwa Festival.
+
