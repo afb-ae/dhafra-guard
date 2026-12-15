@@ -1,0 +1,8 @@
+ Describe what you are working on today.
+We are developing DhafraGuard AI, an intelligent safety and community protection system that acts as a digital safety guard. The project integrates artificial intelligence, dual camera monitoring, automated camera control, real time hazard detection, intelligent alarms and emergency communication. It aims to enhance public safety across Al Dhafra, particularly in remote areas, public events, industrial facilities and restricted zones.
+What does your working core do today?
+Our working prototype uses NVIDIA Jetson Nano and AI enabled cameras to detect people, vehicles and other objects, monitor movement and identify restricted zone violations in real time. The system generates visual and audible alarms, provides automated voice warnings and records safety incidents through an integrated monitoring dashboard.
+The prototype also incorporates motorized camera control, experimental fire detection, GSM emergency communication, geographical mapping and real-time safety analytics. Automatic tracking and emergency notification functionalities are undergoing further testing and refinement.
+Identify two or more real people who tried it and explain what you learned from them.
+The prototype was tested by Dr. Irfan Ahmed and Ms. Anees Bashir, who interacted with the system and evaluated its functionality from technical and practical perspectives.
+The testing helped us identify areas for improvement, particularly camera tracking responsiveness, detection reliability, alarm activation, dashboard usability and the need for a more automated operational workflow. These findings are guiding further development towards a reliable, user-friendly and practical community safety solution.
