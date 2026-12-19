@@ -2,9 +2,11 @@
 
 ## What the supplied screenshots illustrate
 
-- The hardware overview image shows a labeled prototype assembly with a fixed camera, tracking mechanism, SIM808 GSM/GPRS module, PWM controller, and Jetson Nano.
-- The normal dashboard image shows two camera panels, zone overlays, status indicators, and system-health fields. Station and regional coordinates have been masked.
-- The alert image shows the dashboard's critical status for a bottle detected in a restricted zone.
+- The hardware overview photo shows two cameras, a tracking mechanism, SIM808 GSM/GPRS module, PWM controller, and Jetson Nano.
+- The tracking dashboard photo shows two camera panels, zone overlays, tracking telemetry, and system-health fields. Station and regional coordinates have been masked.
+- The alert dashboard photo shows a laptop detected in a restricted zone, with tracking telemetry. Station and regional coordinates have been masked.
+
+The team reports that the camera feeds, detections, dashboard updates, alerts, and tracking shown in these dashboard captures were live. The screenshots are selected evidence and are not a substitute for repeatable test records.
 
 These are selected visual examples. They do not establish measured accuracy, latency, reliability, or safe performance across all conditions.
 
