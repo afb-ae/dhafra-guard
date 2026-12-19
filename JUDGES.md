@@ -6,7 +6,7 @@ DhafraGuard AI is an edge-oriented prototype that uses camera video, object dete
 
 ## Hardware evidence
 
-The [hardware overview](final%20submission/demo/screenshots/01-hardware-overview.jpeg) shows the two cameras, tracking mechanism, SIM808 GSM/GPRS module, PWM controller, and Jetson Nano. The [dashboard screenshots](final%20submission/demo/screenshots/) show a live tracking state and a critical alert. Station and regional coordinates are masked. The alert capture also says physical zone status is unverified while the tracking camera moves; it demonstrates the alert/UI path, not independent proof of the object's physical location. These selected images do not establish measured accuracy or reliability.
+The [hardware overview](final%20submission/demo/screenshots/01-hardware-overview.jpeg) shows the two cameras, tracking mechanism, SIM808 GSM/GPRS module, PWM controller, and Jetson Nano. The [dashboard screenshots](final%20submission/demo/screenshots/) show a live tracking state and a critical alert. Station and regional coordinates are masked. The tracking camera detects and tracks objects live. Its restricted-zone polygon is defined in image coordinates; when the camera pans or tilts, the view-to-world mapping changes and the software does not recalibrate the polygon against a fixed physical boundary. The displayed alert is real, but it is an image-space alert, not proof that an object crossed a verified physical-world boundary. These selected images do not establish measured accuracy or reliability.
 
 See [demo materials](final%20submission/demo/README.md) for image descriptions and [hardware setup notes](final%20submission/demo/HARDWARE_SETUP.md) for a cautious setup checklist.
 
@@ -24,7 +24,7 @@ See the [block diagram and flowchart](final%20submission/documentation/DATA_FLOW
 
 **Live in the demonstration (team-confirmed):** both connected camera feeds, object detection on captured frames, dashboard updates, alerting, and object tracking operated on live camera input. The screenshots show selected moments from that live run; they are not replayed or simulated detections. The application has a separate, clearly labeled “SIMULATION ONLY” panel for exercising alert actions, but that panel was not used for the submitted live-demo evidence.
 
-**Configuration and components not shown as live sensor readings:** station coordinates are entered in configuration and are not a GPS fix. The screenshots show `GSM: not checked`, so no live SMS or call is claimed. Camera 2's physical-zone assessment is explicitly unverified while the camera moves; a tracking-camera alert is an on-screen detection/alert and must not be described as a verified physical-world incursion. Fire screening is an experimental visual heuristic, not a certified detector.
+**GSM and location test status:** The team reports one successful test with a SIM card installed: the SIM808 operated, confirming the GSM notification path at least once. The location information shown during that test was correct, according to the team. GSM and location behavior were not tested repeatedly, so reliability across runs has not been established. The dashboard can also show Dhafra reference coordinates entered in configuration; the screenshot's “not GPS” label applies to that reference value, not to a GPS fix. For moving Camera 2, the image-space zone does not represent a calibrated fixed physical boundary. Its alerts are live visual detections, but must not be described as verified physical-world zone incursions. Fire screening is an experimental visual heuristic, not a certified detector.
 
 In short, the demonstrated camera and detection workflow was live; “simulation” refers only to the separate optional software panel, not to the submitted camera evidence. The code notes also document functions that have not been verified on target hardware. The repository does not include independent test logs proving measured accuracy, latency, or reliability. See [testing notes](final%20submission/demo/TESTING_NOTES.md). Do not imply certification or emergency-service readiness.
 
@@ -34,7 +34,7 @@ In short, the demonstrated camera and detection workflow was live; “simulation
 - First installation requires internet to install dependencies and retrieve model assets.
 - From `final submission/DhafraGuard_AI_v11/`, run `bash install.sh`, then `bash run.sh` on the documented target device.
 - Configure the two camera device paths, formats, and image-space polygons in `config.json`; verify previews and detections on the actual unit.
-- Calibrate pan/tilt only with a suitable power supply, supported bracket, clear travel, and STOP access. Test GSM only with an authorized consenting contact.
+- Calibrate pan/tilt only with a suitable power supply, supported bracket, clear travel, and STOP access. GSM alerts require a SIM, active service, and configured modem/contact settings; use an authorized consenting contact.
 
 Full guidance: [v11 setup](final%20submission/DhafraGuard_AI_v11/README_V11.md), [technical notes](final%20submission/documentation/TECHNICAL_NOTES.md), and [functioning code map](final%20submission/DhafraGuard_AI_v11/FUNCTIONING_CODE.md).
 
@@ -55,4 +55,4 @@ No partnership bonus is claimed. The team has stated that it has no proven colla
 - [`final submission/demo/`](final%20submission/demo/) — hardware/dashboard evidence and setup/testing guides
 - [`final submission/DhafraGuard_AI_v11/`](final%20submission/DhafraGuard_AI_v11/) — complete standalone package, with the relative paths expected by its scripts
 
-This judges' guide is intended as the repository's first stop. The video file is not included; the existing screenshot evidence is in the demo folder.
+This judges' guide is intended as the repository's first stop. The live demonstration video is available in this [Google Drive folder](https://drive.google.com/drive/folders/1AGGB6yABoj4mTD3cWyDv1SzWOij0p4NH?usp=sharing). Screenshot evidence is in the demo folder.
