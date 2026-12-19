@@ -1,0 +1,23 @@
+# Python and virtual environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+
+# Runtime output and evidence
+logs/*
+!logs/.gitkeep
+*.ppm
+*.jpg
+*.jpeg
+*.mp4
+
+# Downloaded model binaries; installer fetches these
+models/*.weights
+
+# Secrets / local configuration overrides
+.env
+.env.*
+!.env.example
+config.local.json
