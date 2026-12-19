@@ -1,0 +1,58 @@
+{
+  "camera_type": "usb",
+  "camera_index": 0,
+  "serial_port": "/dev/ttyTHS1",
+  "baud": 9600,
+  "phone": "",
+  "sms_enabled": false,
+  "site": "Al Dhafra prototype",
+  "confidence": 0.45,
+  "zone": [
+    [
+      0.18,
+      0.23
+    ],
+    [
+      0.82,
+      0.23
+    ],
+    [
+      0.99,
+      0.99
+    ],
+    [
+      0.01,
+      0.99
+    ]
+  ],
+  "persist_seconds": 3,
+  "stationary_seconds": 12,
+  "cooldown_seconds": 120,
+  "model": "models/yolov4-tiny.weights",
+  "model_config": "models/yolov4-tiny.cfg",
+  "labels": "models/coco.names",
+  "device": "/dev/video1",
+  "contact": "Safety officer",
+  "fire_enabled": true,
+  "device2": "/dev/video2",
+  "format1": "mjpeg",
+  "format2": "mjpeg",
+  "zone2": [
+    [
+      0.18,
+      0.23
+    ],
+    [
+      0.82,
+      0.23
+    ],
+    [
+      0.99,
+      0.99
+    ],
+    [
+      0.01,
+      0.99
+    ]
+  ]
+}
